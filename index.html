@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Web</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <!--===============================================-->
+    <!-- ENCABEZADO -->
+    <!--===============================================-->
+    <header class="container-fluid bg-dark d-flex justify-content-center">
+        <p class="text-light mb-0 p-2 fs-6">Contactanos al 123456789</p>
+    </header>
+    <!--===============================================-->
+    <!--  MENU DEL ENCABEZADO -->
+    <!--===============================================-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary p-1 " id="menu">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <span class="text-warning fs-5 fw-bold">League Of Legends</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Equipo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contacto</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="email" placeholder="Correo Electronico" aria-label="email">
+                    <button class="btn btn-dark btn-dark-outline-success" type="button">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!--===============================================-->
+    <!-- SLIDER DE IMAGENES -->
+    <!--===============================================-->
+    <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 4"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="img/Ahri.jpg" class="d-block w-100 img-fluid" alt="slide1">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="text-white" id="nameChamps">Ahri</h5>
+                    <p id="pChamps">LA MUJER ZORRO DE NUEVE COLAS</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/fiddlesticks.jpg" class="d-block w-100 img-fluid" alt="slide2">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="text-white" id="nameChamps">Fiddlesticks</h5>
+                    <p id="pChamps">EL MIEDO ANCESTRAL</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/Kayn.jpg" class="d-block w-100 img-fluid" alt="slide3">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="text-white" id="nameChamps">Kayn</h5>
+                    <p id="pChamps">EL SEGADOR SOMBRÍO</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/Sett.jpg" class="d-block w-100 img-fluid" alt="slide4">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="text-white" id="nameChamps">Sett</h5>
+                    <p id="pChamps">EL JEFE</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!--===============================================-->
+    <!-- INTRO -->
+    <!--===============================================-->
+    <section class="w-50 mx-auto text-center pt-5" id="intro">
+        <h1 class="p-3 border-top border-3">Juega Ya <span id="IntroLet">League Of Legends</span></h1>
+        <p class="p-3 fs-4"><span id="IntroLet">League Of Legends </span>es un juego de estrategia por equipos en el que dos equipos conformados por cinco poderosos campeones se enfrentan para destruir la base del otro</p>
+    </section>
+    <!--===============================================-->
+    <!-- Servicios -->
+    <!--===============================================-->
+    <section class="container-fluid">
+        <div class="row w-75 mx-auto my-5 servicio-fila">
+            <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-start my-5">
+                <img src="img/grieta.jpeg" alt="grieta" width="180" height="160">
+                <div>
+                    <h3 class="fs-5 mt-4 px-4 pb-1">Grieta Del Invocador</h3>
+                    <p class="px-4">Adentrate a la grieta del invocador donde una
+                        batalla de 5 vs 5 comenzara 
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-start my-5">
+                <img src="img/campeones.jpeg" alt="campeones" width="180" height="160">
+                <div>
+                    <h3 class="fs-5 mt-4 px-4 pb-1">Campeones</h3>
+                    <p class="px-4">Descubre tu modo de juego con mas de 150
+                        campeones que tenemos con diferentes roles durante el juego
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-start my-5">
+                <img src="img/esport.avif" alt="Esport" width="180" height="160">
+                <div>
+                    <h3 class="fs-5 mt-4 px-4 pb-1">Esport</h3>
+                    <p class="px-4">Descubre el maravilloso mundo de los
+                        Esports con los grandes equipos de todo el mundo que compiten
+                        por la maxima gloria en Wordls.
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-start my-5">
+                <img src="img/comunidad.jpg" alt="Comunidad" width="180" height="160">
+                <div>
+                    <h3 class="fs-5 mt-4 px-4 pb-1">Comunidad</h3>
+                    <p class="px-4">Descubre el fantastico mundo de nuestra comunidad
+                        que basta de tanto streamers hasta cosplayers 
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--===============================================-->
+    <!-- Acerca de Nosotros -->
+    <!--===============================================-->
+    <section>
+        <div class="w-50 m-auto text-center" id="equipo">
+            <h1 class="mb-5 fs-1" id="riot">Riot Games</h1>
+            <p class="fs-4">
+                Somos una empresa dedicada a los videojuegos que siempre 
+                buscamos los mejor para nuestras comunidades, para nada
+                nos gusta estar de vago sacar unos eventos malos 
+            </p>
+        </div>
+        <div class="mt-5 text-center">
+            <img class="img-fluid" src="img/soul-fighter-viego-final.png" alt="viego">
+        </div>
+
+        <div id="local">
+            <div class="mapa"></div>
+            <div></div>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
